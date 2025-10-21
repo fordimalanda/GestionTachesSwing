@@ -244,3 +244,31 @@ public class main {
         });
     }
 }
+
+class Tache {
+    private static int compteurId = 1;
+    private int id;
+    private String titre;
+    private String description;
+    private String priorite;
+    private String statut;
+
+    public Tache(String titre, String description, String priorite) {
+        this.id = compteurId++;
+        this.titre = titre;
+        this.description = description;
+        this.priorite = priorite;
+        this.statut = "En cours";
+    }
+
+    public int getId() { return id; }
+    public String getTitre() { return titre; }
+    public String getDescription() { return description; }
+    public String getPriorite() { return priorite; }
+    public String getStatut() { return statut; }
+
+    public void setTitre(String titre) { this.titre = titre; }
+    public void setDescription(String description) { this.description = description; }
+    public void setPriorite(String priorite) { this.priorite = priorite; }
+    public void setStatut(String statut) { this.statut = statut; }
+}
